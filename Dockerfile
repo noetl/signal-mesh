@@ -1,7 +1,7 @@
 # signal-mesh — the A2A surface and its durable store.
 #
 # ⚠ Two stages. The builder needs the full toolchain plus git (ehdb-core and
-# ehdb-l0 are git dependencies pinned to tag v0.3.0, not crates.io packages),
+# ehdb-l0 are git dependencies pinned to tag v0.4.1, not crates.io packages),
 # and none of that belongs in the runtime.
 FROM rust:1.90-bookworm AS build
 WORKDIR /src

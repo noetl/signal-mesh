@@ -22,7 +22,7 @@ no real A2A transport, and no scale evidence.
 This crate depends on `ehdb-core` as a **library**, pinned by git tag:
 
 ```toml
-ehdb-core = { git = "https://github.com/noetl/ehdb", tag = "v0.3.0" }
+ehdb-core = { git = "https://github.com/noetl/ehdb", tag = "v0.4.1" }
 ```
 
 The NoETL crates are not published to crates.io, so a git dependency at a tag
