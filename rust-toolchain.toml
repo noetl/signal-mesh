@@ -12,9 +12,9 @@
 # which is not the same thing; the lint's own `rust-clippy/rust-X.Y.Z` URL is the
 # authoritative signal.
 #
-# 1.99.0 is what CI already resolved to, so nothing changes today. Bump deliberately,
+# 1.100.1 is the latest stable as of 2026-12-09, verified clean. Bump deliberately,
 # together with any lint fallout.
 [toolchain]
-channel = "1.99.0"
+channel = "1.100.1"
 profile = "minimal"
 components = ["rustfmt", "clippy"]
